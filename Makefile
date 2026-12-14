@@ -19,7 +19,7 @@ updateVersion: | $(dist_dir)
 	rsync --checksum $(dist_dir)/environment.prod.ts $(main_dir)/src/environments/environment.prod.ts	
 
 $(dist_dir)/.build: $(main_dir) $(main_dir)/src $(main_dir)/src/environments/environment.prod.ts
-	cd $(main_dir) && ng build --prod --output-path=$(dist_dir)/html --base-href / --output-hashing none
+	cd $(main_dir) && npx ng build --prod --output-path=$(dist_dir)/html --base-href / --output-hashing none
 	touch $(dist_dir)/.build
 
 build: updateVersion $(dist_dir)/.build

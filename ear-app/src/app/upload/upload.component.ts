@@ -62,6 +62,7 @@ export class UploadComponent extends BaseComponent implements OnInit, OnDestroy,
   PhoneAudioType = 1;
   VideoType = 2;
   ZoomType = 3;
+  AudioV2BetaType = 4;
 
   videoExt = ['.mp4'];
   zoomExt = ['.m4a'];
@@ -284,6 +285,9 @@ export class UploadComponent extends BaseComponent implements OnInit, OnDestroy,
     }
     if (index === this.PhoneAudioType) {
       return 'audioPhone';
+    }
+    if (index === this.AudioV2BetaType) {
+      return 'mlf01';
     }
     if (index === this.VideoType) {
       return 'audioDefault';
